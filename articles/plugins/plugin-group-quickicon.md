@@ -9,7 +9,7 @@
 
 ## Descrição do Grupo
 
-Ícones Rápidos aparecem nos painéis do Painel Inicial para fornecer acesso visual fácil às funcionalidades do Joomla como uma alternativa ao uso dos Menus do Administrador. Alguns dos Ícones Rápidos obtêm informações adicionais após a exibição inicial. Os plugins são usados para obter essa informação adicional. Por exemplo, este é o painel de Verificações de Atualização mostrando que duas atualizações de Extensões estão disponíveis.
+Ícones Rápidos aparecem nos painéis do Painel Inicial para fornecer acesso visual fácil às funcionalidades do Joomla como uma alternativa ao uso dos Menus do Administrador. Alguns dos Ícones Rápidos obtêm informações adicionais após a exibição inicial. Os plugins são usados para obter essa informação adicional. Por exemplo, este é o painel de Notificações mostrando que três atualizações de extensões estão disponíveis, duas das quais são de segurança.
 
 ![Painel de verificações de atualização no painel inicial](../../../pt/images/plugins/plugin-group-quickicon/01-notifications-module.png)
 
@@ -18,6 +18,8 @@ Se você observar cuidadosamente o carregamento ou recarregamento da página, ve
 ### Ícone Rápido - Notificação de Atualizações de Extensões Joomla!
 
 Verifica atualizações das suas extensões de terceiros instaladas e notifica você quando visita a página do Painel Inicial.
+
+A partir do Joomla 5.4.9 e 6.2, a notificação também indica o nome de cada extensão que tem uma atualização de segurança.
 
 - **Grupo** O grupo deste plugin (este valor é comparado com o grupo usado nos módulos de Ícones Rápidos para injetar ícones).
 
